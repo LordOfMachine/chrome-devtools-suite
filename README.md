@@ -1,16 +1,45 @@
-# LordOfMachine — Local-First Chrome DevTools & Productivity Suite
+﻿# Chrome DevTools Suite
 
-A suite of zero-dependency, Manifest V3 Chrome extensions built for developers. 100% local execution, strict Content Security Policy, and zero telemetry.
+A suite of **four zero-dependency, local-first Manifest V3 Chrome extensions** built for developers and technical researchers. Every tool runs 100% locally in your browser with zero external telemetry and zero backend servers.
 
-## Extensions
+> **Privacy First:** Your headers, tokens, AI streams, network logs, and research notes never leave your machine. Read the full [Privacy Policy](./PRIVACY.md).
 
-| Extension | Description | License |
-| :--- | :--- | :--- |
-| **Header & Auth Switcher** | Inject and toggle custom HTTP request headers & Bearer tokens locally via `declarativeNetRequest`. | Free / Pro Lifetime |
-| **Local Bug & Repro Bundler** | Capture failing `fetch`/`XHR` requests, console errors, and sanitized cURL repro bundles in one click. | Free / Pro Lifetime |
-| **AI & SSE Stream Inspector** | Inspect live LLM `text/event-stream` & NDJSON streams, TTFT, and token speed inside Chrome DevTools. | Free / Pro Lifetime |
-| **Local Side Panel Research Engine** | Auto-group open tabs by domain and keep persistent per-page Markdown notes in Chrome's Side Panel. | Free / Pro Lifetime |
+---
 
-## Privacy & Support
-- **Privacy Policy:** [PRIVACY.md](./PRIVACY.md)
-- **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/LordOfMachine/chrome-devtools-suite/issues)
+## Suite Overview & Release Status
+
+| Extension | Purpose | Chrome Web Store | Free Tier | Pro Lifetime License |
+| :--- | :--- | :--- | :--- | :--- |
+| **AI & SSE Stream Inspector** | Inspect live LLM `text/event-stream` & NDJSON responses, TTFT, and token metrics in DevTools | `Wave 1 · In Review` | Real-time parser, TTFT & token count | [Get Pro ($29)](https://polar.sh) — Tokens/sec, Chunk Inspector, JSON export |
+| **Local Bug & Repro Bundler** | Buffer failing `fetch`/XHR requests & console errors into redacted bug reports | `Wave 1 · In Review` | 30-event ring buffer, secret redaction, Markdown export | [Get Pro ($24)](https://buy.polar.sh/polar_cl_814EZb4twpPbNbFRVciHb6PcjxvTVIuXSO0kK2I5H8O) — Sanitized cURL & JSON bundle export |
+| **Header & Auth Switcher** | Inject and toggle custom HTTP request headers via native `declarativeNetRequest` | `Wave 2 · Up Next` | Custom header profiles & domain rules | [Get Pro ($19)](https://buy.polar.sh/polar_cl_PjWXrEGi8uM5vEz371tnu7OmQNBqFRri9wdzf0rmMbp) — Unlimited profiles & JSON import/export |
+| **Side Panel Research Engine** | Capture highlights, organize local notes, and export structured Markdown in Chrome's Side Panel | `Wave 2 · Up Next` | Persistent side panel notes & web clipping | [Get Pro ($19)](https://buy.polar.sh/polar_cl_xnZAU67ehCrl5ZUClYERUOSyscaLmm4gX24wj10tXf4) — Multi-notebook tags & full Markdown export |
+
+---
+
+## Architecture & Licensing
+
+* **Manifest V3 Native:** Built with vanilla JavaScript and native Chrome APIs (`declarativeNetRequest`, `devtools.panels`, `sidePanel`, `chrome.storage.local`)—no bloated frameworks or external CDNs.
+* **Instant Pro Activation:** Purchasing a lifetime license via Polar.sh issues a license key immediately. Paste the key into the extension's **Pro / Upgrade** view to unlock all Pro features locally.
+
+---
+
+## Previews
+
+### 1. AI & SSE Stream Inspector (`Wave 1`)
+![AI & SSE Stream Inspector](./screenshots/ai-stream-inspector.png)
+
+### 2. Local Bug & Repro Bundler (`Wave 1`)
+![Local Bug & Repro Bundler](./screenshots/bug-bundler.png)
+
+### 3. Header & Auth Switcher (`Wave 2`)
+![Header & Auth Switcher](./screenshots/header-switcher.png)
+
+### 4. Side Panel Research Engine (`Wave 2`)
+![Side Panel Research Engine](./screenshots/side-panel-research.png)
+
+---
+
+## Support & Issues
+
+Found a bug or have a feature request? Open a ticket in the [Issues tab](https://github.com/LordOfMachine/chrome-devtools-suite/issues).
