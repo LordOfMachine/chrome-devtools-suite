@@ -43,3 +43,4 @@ A suite of **four zero-dependency, local-first Manifest V3 Chrome extensions** b
 ## Support & Issues
 
 Found a bug or have a feature request? Open a ticket in the [Issues tab](https://github.com/LordOfMachine/chrome-devtools-suite/issues).
+
